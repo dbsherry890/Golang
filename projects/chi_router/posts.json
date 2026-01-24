@@ -1,0 +1,122 @@
+[
+  {
+    "id": "1",
+    "title": "Getting Started with Go",
+    "body": "This post introduces the Go programming language and its basic features.",
+    "author": "Alice"
+  },
+  {
+    "id": "2",
+    "title": "Understanding Goroutines",
+    "body": "Learn how to use goroutines to achieve concurrency in Go.",
+    "author": "Bob"
+  },
+  {
+    "id": "3",
+    "title": "Using Channels in Go",
+    "body": "Channels are a powerful way to communicate between goroutines.",
+    "author": "Charlie"
+  },
+  {
+    "id": "4",
+    "title": "Interfaces in Go",
+    "body": "This post explores how to define and implement interfaces in Go.",
+    "author": "Dana"
+  },
+  {
+    "id": "5",
+    "title": "Error Handling Best Practices",
+    "body": "Effective ways to manage errors in Go applications.",
+    "author": "Alice"
+  },
+  {
+    "id": "6",
+    "title": "Understanding Chi Router",
+    "body": "A deep dive into building REST APIs with the chi router.",
+    "author": "Bob"
+  },
+  {
+    "id": "7",
+    "title": "Writing Unit Tests in Go",
+    "body": "A quick guide to testing your Go code with the testing package.",
+    "author": "Charlie"
+  },
+  {
+    "id": "8",
+    "title": "Using Go Modules",
+    "body": "Learn how to manage dependencies with Go modules.",
+    "author": "Dana"
+  },
+  {
+    "id": "9",
+    "title": "Building a Web Server",
+    "body": "Step-by-step instructions to create a basic web server using net/http.",
+    "author": "Alice"
+  },
+  {
+    "id": "10",
+    "title": "JSON Encoding and Decoding",
+    "body": "How to serialize and parse JSON in Go using encoding/json.",
+    "author": "Bob"
+  },
+  {
+    "id": "11",
+    "title": "Working with Databases",
+    "body": "Introduction to using SQL databases in Go with database/sql.",
+    "author": "Charlie"
+  },
+  {
+    "id": "12",
+    "title": "Using Context for Timeouts",
+    "body": "Manage request lifecycles and timeouts using the context package.",
+    "author": "Dana"
+  },
+  {
+    "id": "13",
+    "title": "File I/O in Go",
+    "body": "How to read from and write to files using os and bufio.",
+    "author": "Alice"
+  },
+  {
+    "id": "14",
+    "title": "Creating REST APIs in Go",
+    "body": "Best practices for designing RESTful endpoints in Go.",
+    "author": "Bob"
+  },
+  {
+    "id": "15",
+    "title": "Middleware with Chi",
+    "body": "Learn to build and use custom middleware in chi.",
+    "author": "Charlie"
+  },
+  {
+    "id": "16",
+    "title": "Handling JSON Requests",
+    "body": "Parse incoming JSON payloads and respond with JSON.",
+    "author": "Dana"
+  },
+  {
+    "id": "17",
+    "title": "Deploying Go Apps",
+    "body": "Steps to deploy Go web apps to production.",
+    "author": "Alice"
+  },
+  {
+    "id": "18",
+    "title": "Logging in Go",
+    "body": "Setup structured and unstructured logs using the log package.",
+    "author": "Bob"
+  },
+  {
+    "id": "19",
+    "title": "Working with Time",
+    "body": "Formatting and manipulating time values with the time package.",
+    "author": "Charlie"
+  },
+  {
+    "id": "20",
+    "title": "Go CLI Tools",
+    "body": "Build command-line tools with Go and cobra.",
+    "author": "Dana"
+  }
+]
